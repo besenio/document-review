@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Data: raw email and pipeline outputs never go in git
+data/raw/*
+data/staging/*
+data/manifests/*
+!data/**/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Angular
+web/node_modules/
+web/dist/
+web/.angular/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
