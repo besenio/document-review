@@ -1,0 +1,1 @@
+"""Pipeline stages: collect -> parse -> normalize -> dedup -> near-dup -> thread -> load."""
